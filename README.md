@@ -2,6 +2,10 @@
 <p align="center"><b>Full-Stack Developer</b> · React · Node.js · Express · MongoDB</p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/ahmet-hamo-13306330a/"><img src="https://img.shields.io/badge/LinkedIn-Ahmet_Hamo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=fff" alt="Node.js" />
