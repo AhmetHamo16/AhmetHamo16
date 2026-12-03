@@ -30,7 +30,7 @@ My projects are real stores: online shopping, order management, an in-store cash
 | Project | What it is | Stack |
 |---|---|---|
 | [**ARAM Telecom**](https://github.com/AhmetHamo16/aram-telecom) | Phone store with an admin panel and a cashier POS: catalog with options and used-phone details, cash-on-delivery checkout, order tracking, per-option barcodes and label printing, three languages | React 19, Express 5, MongoDB |
-| [**Melora**](https://github.com/AhmetHamo16/luxbag-store) | Online bag store with a cashier system: catalog, cart and checkout, admin dashboard and in-store sales | React, Express, MongoDB |
+| [**Melora**](https://github.com/AhmetHamo16/luxbag-store) · [live demo](https://luxbag-store.vercel.app) | Online bag store with a cashier system: catalog, cart and checkout, admin dashboard and in-store sales | React, Express, MongoDB |
 
 ---
 
